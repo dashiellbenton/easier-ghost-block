@@ -153,7 +153,7 @@ tasks.register('universalJar', Jar) {
                 id           : 'easierghostblock',
                 version      : mod_version,
                 name         : 'Easier Ghost Block',
-                description  : 'Delays the server\'s confirmation of your block breaks/places by a configurable amount of ticks or milliseconds, so ghost blocks are easy to make on low-ping servers and in singleplayer. Universal jar for Minecraft 1.21 - 26.3.',
+                description  : 'Delays the server\'s confirmation of your block breaks/places by a configurable amount of ticks or milliseconds, so ghost blocks are easy to make on low-ping servers and in singleplayer. Universal jar for Minecraft 1.21 - 26.4.',
                 authors      : ['dashiellbenton'],
                 contact      : [sources: 'https://github.com/dashiellbenton/easier-ghost-block',
                                 issues : 'https://github.com/dashiellbenton/easier-ghost-block/issues'],
@@ -163,7 +163,7 @@ tasks.register('universalJar', Jar) {
                 jars         : nestedFiles.collect { [file: "META-INF/jars/${it.name}".toString()] },
                 depends      : [
                         fabricloader              : '>=0.16.0',
-                        minecraft                 : '>=1.21 <26.4',
+                        minecraft                 : '>=1.21 <26.5',
                         'fabric-api'              : '*',
                         yet_another_config_lib_v3 : '>=3.6.0',
                 ],

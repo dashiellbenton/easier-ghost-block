@@ -1,6 +1,6 @@
 # Easier Ghost Block
 
-A client-side Fabric mod for Minecraft: Java Edition **1.21.1 to 26.3**. It makes ghost blocks easy to create on low-ping servers and in singleplayer.
+A client-side Fabric mod for Minecraft: Java Edition **1.21.1 to 26.4**. It makes ghost blocks easy to create on low-ping servers and in singleplayer.
 
 ## How it works
 
@@ -41,7 +41,7 @@ The config file is `config/easierghostblock.json`.
 
 ## Downloads / supported versions
 
-**Easiest:** use `easier-ghost-block-<version>-universal.jar`. One jar works on every supported version, from 1.21 to 26.3.x. It contains every per-version build (Jar-in-Jar), and Fabric Loader only loads the one that matches your game.
+**Easiest:** use `easier-ghost-block-<version>-universal.jar`. One jar works on every supported version, from 1.21 to 26.4.x. It contains every per-version build (Jar-in-Jar), and Fabric Loader only loads the one that matches your game.
 
 There are also per-version jars, and each one covers a range of Minecraft versions:
 
@@ -57,6 +57,7 @@ There are also per-version jars, and each one covers a range of Minecraft versio
 | `+26.1` | 26.1 – 26.1.2 |
 | `+26.2` | 26.2.x |
 | `+26.3` | 26.3.x |
+| `+26.4` | 26.4.x |
 
 ## Building
 
